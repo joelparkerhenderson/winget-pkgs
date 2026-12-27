@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: schematron-rust.schematron
+PackageVersion: 0.27.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: schematron.exe
+  PortableCommandAlias: schematron
+Commands:
+- schematron
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/schematron-rust/schematron-rust/releases/download/v0.27.0/schematron-0.27.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: F5F7A8060F08E63DBA02F17A1477F0AD1C59A5461FE011B8FDCE7E88D3D3124F
+- Architecture: arm64
+  InstallerUrl: https://github.com/schematron-rust/schematron-rust/releases/download/v0.27.0/schematron-0.27.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: BB51114CFE2CC000905395839350C24BF75723F0CE6F3A8F4066D3DFDE4AA032
+ManifestType: installer
+ManifestVersion: 1.28.0
