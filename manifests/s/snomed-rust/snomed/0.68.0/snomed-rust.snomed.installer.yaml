@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: snomed-rust.snomed
+PackageVersion: 0.68.0
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- snomed
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: snomed-0.68.0-x86_64-pc-windows-msvc/snomed.exe
+    PortableCommandAlias: snomed
+  InstallerUrl: https://github.com/snomed-rust/snomed-rust/releases/download/v0.68.0/snomed-0.68.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 1E2942D7815C4A1D91282FB7BC7AE663D2D336BD49756D662A100A58089D085D
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: snomed-0.68.0-aarch64-pc-windows-msvc/snomed.exe
+    PortableCommandAlias: snomed
+  InstallerUrl: https://github.com/snomed-rust/snomed-rust/releases/download/v0.68.0/snomed-0.68.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: D69DC5FCD1ECD169022CDC513D4A4BA48FF6A50119E196783AC49642CF4BB7EB
+ManifestType: installer
+ManifestVersion: 1.28.0
